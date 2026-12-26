@@ -21,6 +21,7 @@ The launcher tells you when there is a new version and can install it for you. Y
 - An endgame with 24 maps in 16 tiers and an atlas with its own upgrades
 - 38 unique items, rare gear, and 12 kinds of orbs to craft and trade with
 - Ready-made builds for every specialisation
+- Co-op for up to six heroes, over the internet with a code or at home, with the same characters as when playing alone
 
 ![Fighting the final boss](pictures/screenshot-1-final-boss.png)
 ![Minions in the swamp](pictures/screenshot-2-minions.png)
@@ -32,5 +33,5 @@ Open an [issue](https://github.com/MRFOOT147/morvanes-curse/issues).
 
 ## Credits
 
-Art: [Dungeon Crawl Stone Soup tiles](https://github.com/crawl/tiles) (CC0). Made with [Godot Engine](https://godotengine.org/license) (MIT licence).
+Art: [Dungeon Crawl Stone Soup tiles](https://github.com/crawl/tiles) (CC0). Made with [Godot Engine](https://godotengine.org/license) (MIT licence). Internet play: Epic Online Services, through [Epic Online Services Godot](https://github.com/3ddelano/epic-online-services-godot) (MIT licence).
 The game was developed with the help of generative AI. This page holds the finished game, not its source code.
